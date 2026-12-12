@@ -1,0 +1,9 @@
+{
+  "name": "ClientSettingsBackup",
+  "type": "module",
+  "name_in_evo": "ClientSettingsBackup",
+  "category": "Utilities",
+  "description": "ClientSettings backup and restore module",
+  "author": "Nicola1971",
+  "image": "assets/modules/clientsettingsbackup/thumb.webp"
+}
